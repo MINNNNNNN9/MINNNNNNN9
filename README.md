@@ -23,11 +23,11 @@ hardware & signals → model training → real-time inference → platform → c
 ---
 
 Most days you'll find me in front of a computer — usually debugging
-something, occasionally on purpose. I like trying new things; if a
-new technology shows up, I'll probably take it apart to see how it
-works. 🔧
+something, often something I broke myself. I like trying new
+things; if a new technology shows up, I'll probably take it apart
+to see how it works. 🔧
 
-大部分時間都泡在電腦前，通常在 debug，偶爾是故意的。
+大部分時間都泡在電腦前，不是 debug，就是在製造新的 bug。
 喜歡接觸新事物，看到新技術就想拆開來玩玩看。
 
 <p align="center">
