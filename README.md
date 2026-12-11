@@ -8,7 +8,6 @@ systems end to end — from hardware data capture to cloud operations.
 
 ```
 hardware & signals → model training → real-time inference → platform → cloud
-   硬體與生理訊號        AI 影像模型訓練      即時推論部署       全端平台     維運
 ```
 
 ### What I'm into
