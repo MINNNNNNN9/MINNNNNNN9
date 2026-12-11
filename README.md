@@ -20,16 +20,6 @@ hardware & signals → model training → real-time inference → platform → c
   clinical decision support, built and operated end to end
 - 🤖 **AI agent tooling** — making agents prove their work instead
   of just claiming it
-
-### Featured projects
-
-- **[no-bluff-muse-skills](https://github.com/MINNNNNNN9/no-bluff-muse-skills)**
-  — Skills that stop Muse from bluffing: proof-of-work verification,
-  evidence-based code review, root-cause debugging.
-- **[muse-ai-council](https://github.com/MINNNNNNN9/muse-ai-council)**
-  — Don't trust one AI. Make three argue first: independent voices
-  propose, critique, revise, and audit hard decisions.
-
 ---
 
 Most days you'll find me in front of a computer — usually debugging
